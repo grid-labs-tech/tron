@@ -106,8 +106,8 @@ api-lint:
 	@echo "========================================="
 	@echo "🔍 Linting API (format + ruff check)..."
 	@echo "========================================="
-	@cd api && uv tool run ruff format app/
-	@cd api && uv tool run ruff check app/ --output-format=github
+	@cd api && uv tool run ruff@0.15.11 format app/
+	@cd api && uv tool run ruff@0.15.11 check app/ --output-format=github
 
 portal-lint:
 	@echo "========================================="
